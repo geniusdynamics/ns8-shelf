@@ -49,7 +49,7 @@ buildah config --entrypoint=/ \
     --label="org.nethserver.tcp-ports-demand=1" \
     --label="org.nethserver.rootfull=0" \
     --label="org.nethserver.min-core=3.20.1" \
-    --label="org.nethserver.images=docker.io/shelf-nu/shelf.nu:2.6.1 docker.io/supabase/postgres:17.12.0.006 docker.io/supabase/gotrue:v2.199.0 docker.io/postgrest/postgrest:v14.18 docker.io/supabase/storage-api:v1.106.5 docker.io/library/nginx:1.31.11-alpine" \
+    --label="org.nethserver.images=ghcr.io/shelf-nu/shelf.nu:2.6.1 docker.io/supabase/postgres:17.12.0.006 docker.io/supabase/gotrue:v2.199.0 docker.io/postgrest/postgrest:v14.18 docker.io/supabase/storage-api:v1.106.5 docker.io/library/nginx:1.31.11-alpine" \
     "${container}"
 # Commit the image
 buildah commit "${container}" "${repobase}/${reponame}"
